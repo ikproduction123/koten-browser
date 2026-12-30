@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Firefox-inspired Flame Orange & Violet -->
+    <color name="koten_accent_orange">#FFFF8A50</color>
+    <color name="koten_accent_amber">#FFFFBD4F</color>
+    <color name="koten_accent_purple">#FF9059FF</color>
+    <color name="koten_accent_violet_light">#FFB58BFF</color>
+    <color name="koten_accent_blue">#FF5B9EFF</color>
+
+    <!-- Dark Theme Surfaces (Fenix Dark) -->
+    <color name="koten_bg">#FF1C1B22</color>
+    <color name="koten_surface">#FF2B2A33</color>
+    <color name="koten_surface_elevated">#FF363540</color>
+    <color name="koten_toolbar_bg">#FF1C1B22</color>
+    <color name="koten_address_bar_bg">#FF2B2A33</color>
+    <color name="koten_divider">#FF3A3944</color>
+    <color name="koten_shortcut_bg">#FF2B2A33</color>
+    <color name="koten_chip_bg">#FF363540</color>
+
+    <!-- Text Colors (Dark) -->
+    <color name="koten_text_primary">#FFFBFBFE</color>
+    <color name="koten_text_secondary">#FFCFCFD8</color>
+    <color name="koten_text_hint">#FF9F9FAD</color>
+    <color name="koten_icon_primary">#FFFBFBFE</color>
+    <color name="koten_icon_secondary">#FFCFCFD8</color>
+
+    <!-- Security / Status -->
+    <color name="koten_secure_green">#FF54FFBD</color>
+    <color name="koten_insecure_red">#FFFF6B7A</color>
+    <color name="koten_shield_active">#FF9059FF</color>
+
+    <color name="ripple_light">#2EFFFFFF</color>
+</resources>

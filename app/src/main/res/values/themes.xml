@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KotenBrowser" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/koten_accent_orange</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/koten_surface_elevated</item>
+        <item name="colorOnPrimaryContainer">@color/koten_text_primary</item>
+        <item name="colorSecondary">@color/koten_accent_purple</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/koten_bg</item>
+        <item name="colorSurface">@color/koten_surface</item>
+        <item name="colorOnSurface">@color/koten_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/koten_text_secondary</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:navigationBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.KotenBrowser.BottomSheet</item>
+    </style>
+
+    <style name="ThemeOverlay.KotenBrowser.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.KotenBrowser.BottomSheet</item>
+    </style>
+
+    <style name="Widget.KotenBrowser.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.KotenBrowser.BottomSheet</item>
+        <item name="backgroundTint">@color/koten_surface</item>
+    </style>
+
+    <style name="ShapeAppearance.KotenBrowser.BottomSheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">20dp</item>
+        <item name="cornerSizeTopRight">20dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="Widget.KotenBrowser.ToolbarIconButton" parent="Widget.Material3.Button.IconButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">centerInside</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+    </style>
+</resources>

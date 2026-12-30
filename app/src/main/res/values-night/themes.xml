@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KotenBrowser" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/koten_accent_orange</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/koten_surface_elevated</item>
+        <item name="colorOnPrimaryContainer">@color/koten_text_primary</item>
+        <item name="colorSecondary">@color/koten_accent_purple</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/koten_bg</item>
+        <item name="colorSurface">@color/koten_surface</item>
+        <item name="colorOnSurface">@color/koten_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/koten_text_secondary</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:navigationBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.KotenBrowser.BottomSheet</item>
+    </style>
+</resources>

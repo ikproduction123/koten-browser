@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Firefox-inspired Flame Orange & Violet -->
+    <color name="koten_accent_orange">#FFFF7139</color>
+    <color name="koten_accent_amber">#FFFFBD4F</color>
+    <color name="koten_accent_purple">#FF592ACB</color>
+    <color name="koten_accent_violet_light">#FF9059FF</color>
+    <color name="koten_accent_blue">#FF0060DF</color>
+
+    <!-- Light Theme Surfaces (Fenix Light) -->
+    <color name="koten_bg">#FFF9F9FB</color>
+    <color name="koten_surface">#FFFFFFFF</color>
+    <color name="koten_surface_elevated">#FFF0F0F4</color>
+    <color name="koten_toolbar_bg">#FFFFFFFF</color>
+    <color name="koten_address_bar_bg">#FFEFEFF4</color>
+    <color name="koten_divider">#FFE0E0E6</color>
+    <color name="koten_shortcut_bg">#FFFFFFFF</color>
+    <color name="koten_chip_bg">#FFE8E8EF</color>
+
+    <!-- Text Colors (Light) -->
+    <color name="koten_text_primary">#FF15141A</color>
+    <color name="koten_text_secondary">#FF5B5B66</color>
+    <color name="koten_text_hint">#FF73737E</color>
+    <color name="koten_icon_primary">#FF15141A</color>
+    <color name="koten_icon_secondary">#FF5B5B66</color>
+
+    <!-- Private Browsing Theme (Always Deep Violet, signature Firefox!) -->
+    <color name="koten_private_bg">#FF25134B</color>
+    <color name="koten_private_surface">#FF321C61</color>
+    <color name="koten_private_toolbar">#FF1C103A</color>
+    <color name="koten_private_address_bar">#FF3A206E</color>
+    <color name="koten_private_divider">#FF4A2E82</color>
+    <color name="koten_private_text_primary">#FFFBFBFE</color>
+    <color name="koten_private_text_secondary">#FFD0BEFF</color>
+    <color name="koten_private_accent">#FFB58BFF</color>
+
+    <!-- Security / Status -->
+    <color name="koten_secure_green">#FF2AC3A2</color>
+    <color name="koten_insecure_red">#FFFF4F5E</color>
+    <color name="koten_shield_active">#FF592ACB</color>
+
+    <!-- Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="ripple_light">#1F592ACB</color>
+    <color name="ripple_dark">#2EFFFFFF</color>
+</resources>

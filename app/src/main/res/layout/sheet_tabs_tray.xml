@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tabsTrayRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/koten_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Drag Handle -->
+        <View
+            android:layout_width="36dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/bg_bottom_sheet_handle" />
+
+        <!-- Tab Tray Header (Normal / Private Switcher + Close All) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="8dp">
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/tabTraySwitcher"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@color/transparent"
+                app:tabIndicatorColor="@color/koten_accent_orange"
+                app:tabIndicatorHeight="3dp"
+                app:tabSelectedTextColor="@color/koten_accent_orange"
+                app:tabTextColor="@color/koten_text_secondary" />
+
+            <ImageButton
+                android:id="@+id/btnCloseAllTabs"
+                style="@style/Widget.KotenBrowser.ToolbarIconButton"
+                android:contentDescription="@string/tabs_close_all"
+                android:src="@drawable/ic_delete" />
+
+            <ImageButton
+                android:id="@+id/btnCloseTray"
+                style="@style/Widget.KotenBrowser.ToolbarIconButton"
+                android:contentDescription="@string/cd_close"
+                android:src="@drawable/ic_close" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/koten_divider" />
+
+        <!-- Grid of Open Tab Cards -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvTabsGrid"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:padding="10dp"
+            android:paddingBottom="88dp" />
+
+        <!-- Empty State -->
+        <LinearLayout
+            android:id="@+id/tabsEmptyState"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="32dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/ivTabsEmptyIcon"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:alpha="0.5"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_tabs_normal" />
+
+            <TextView
+                android:id="@+id/tvTabsEmptyMessage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="@string/tabs_empty_normal"
+                android:textColor="@color/koten_text_secondary"
+                android:textSize="15sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Floating Action Button: New Tab / New Private Tab -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabNewTab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="20dp"
+        android:contentDescription="@string/cd_new_tab"
+        android:src="@drawable/ic_add"
+        app:backgroundTint="@color/koten_accent_orange"
+        app:tint="@color/white" />
+</FrameLayout>
